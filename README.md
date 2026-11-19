@@ -12,10 +12,10 @@ All the different html files represent my progress (some out of date though)!
 
 ## Websites:
 If you are on GitHub Pages, these are the file links:
-> [Main Page](html/index.html "My Main Page!")
+> [Main Page](https://pinepined.github.io/my-website/html/index.html "My Main Page!")
 
-> [HyperText Markup Language](html/HyperTextMarkupLanguage.html "My First Website made!")
+> [HyperText Markup Language](https://pinepined.github.io/my-website/html/HyperTextMarkupLanguage.html "My First Website made!")
 
->[My Portfolio](html/Myportfolio.html "Check my Portfolio!")
+>[My Portfolio](https://pinepined.github.io/my-website/html/Myportfolio.html "Check my Portfolio!")
 
 *(i'm too lazy to include all of them so uhhhh)*
