@@ -1,0 +1,34 @@
+/*
+quick remider: border styling, coloring, and sizing works like this:
+border-style: solid; = all the border sides are styled solid.
+border-style: solid inset: = the top & bottom sides are solid, and the left & right are styled inset.
+border-style: solid inset outset: = the top side is solid, the left & right sides are inset, and the bottom side is styled outset.
+border-style: solid inset outset dashed; = the top side is solid, the right side is inset, the bottom side is outset, and the left side is styled dashed.
+! replace the style in "border-style: ;" with width or color for width and coloring here !
+
+
+border rounding works a bit differently tho:
+border-radius: 10px; = all the corners are rounded 10 pixels
+border-radius: 10px 12px; = the top-left & bottom-right pixels are rounded 10 pixels, and the top-right & bottom-left corners are rounded 12 pixels
+border-radius: 10px 12px 15px; = top-left corner is rounded, top-right & bottom-left corners are rounded 12 pixels, and the bottom-right corner is rounded 15 pixels.
+border-radius: 10px 12px 15px 8px; = the top-left corner is rounded 10 pixels, the top-right corner is rounded 12 pixels, the bottom-right corner is rounded 15 pxiels, and the bottom-left corner is rounded 8 pixels.
+! instead of going top, right, bottom, then left, it goes top-left, top-right, bottom-right, then bottom-left !
+
+backgrouds can be positioned.
+using "background-position: ;" you can set many values, such as: top, right, left, bottom, center, custom position percentages, and custom x & y positions. 
+! IMPORTANT: use two, or the unspecified property will be set to center !
+
+reminder: using a large margin can make your elements look like shit. use specifics such as margin-top and/or margin-bottom.
+margin: auto; is a horizontal centerer. it takes your width value, and with the extra space, splits it in the sides for the margin.
+margin: inherit; relies on a parent element's set margin value(s) as its own.
+! margins values work the same as borders !
+
+Margins weirdly collapse:
+margins collapse into eachother. if you make a top-margin value 30px, and a bottom value of 30px, instead of adding up to 60px, the element has a combined vertical margin of 30px.
+margin collapsing only happens on vertical values (top-margin: & botttom-margin:), never on horizontal values (left-margin: & right-margin:).
+! margin collapse always collapses to the largest value !
+
+padding(ton)s:
+padding values work the same way as margins and/or borders.
+paddings can have percentage (%) values, based off the element's width.
+*/

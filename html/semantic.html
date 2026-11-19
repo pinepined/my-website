@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="author" content="Pinepined" />
+        <title>Semanticism</title>
+        <meta name="description" content="HTML Semantics and Javascript interaction." />
+        <meta name="keywords" content="HTML, Semantics, Javascript, Interaction" />
+        <link href="../css/styles.css" rel="stylesheet" type="text/css" />
+        <link rel="icon" type="image/png" href="https://img.icons8.com/?size=100&id=JgMkyDIhH9gy&format=png" />
+        <script>
+            function myFunction() {
+            document.getElementById("falseHTML").innerHTML = "Whoa, I just transformed..! How'd THAT happen?";
+            document.getElementById("falseHTML").style.fontSize = "15px";
+           document.getElementById("falseHTML").style.fontWeight = "bolder";
+           document.getElementById("falseHTML").style.fontFamily = "Arial"; 
+           document.getElementById("falseHTML").style.margin = "23px";
+            }
+        </script>
+    </head>
+
+    <body>
+        <header class="header-center">
+            <h1>Time for some semantic tags.</h1>
+        </header>
+        <br />
+        <button type="button" class="img-center" onclick="alert('You clicked it! Congrats, you got NOTHING!!!')">... a button?</button>
+        <hr />
+        <div class="img-center">
+            <iframe name="index" src="index.html" title="Webception" style="border: 2px solid grey; border-radius: 6px;" width="500px" height="455px"></iframe>
+        </div>
+        <br />
+        <div class="link-center">
+            <a href="index.html" name="index" title="Check out the main page!">
+                Is that... how is my website in a WEBSITE??? <br /> <span class="sub-card">- call that an webception.</span>
+            </a>
+        </div>
+        <p id="falseHTML">Some things in HTML really are interesting...</p>
+        <div class="link-center">
+            <noscript>Come on man, enable Javascript. Unless you are using some old software, ITS UNIVERSALLY SUPPORTED!!!</noscript>
+        </div>
+        <div class="link-center">
+            <button type="button" class="img-center" onclick="myFunction()">Wanna see something&nbsp;<em>MORE</em>&nbsp;interesting?</button>
+        </div>
+    </body>
+</html>
