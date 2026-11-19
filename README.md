@@ -11,7 +11,7 @@ All the different html files represent my progress (some out of date though)!
 - The `buncha crap` folder is just random stuff, don't even bother with it.
 
 ## Websites:
-If you are on GitHub Pages, these are the file links:
+These are the HTML files links here:
 > [Main Page](https://pinepined.github.io/my-website/html/index.html "My Main Page!")
 
 > [HyperText Markup Language](https://pinepined.github.io/my-website/html/HyperTextMarkupLanguage.html "My First Website made!")
