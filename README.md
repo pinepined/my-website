@@ -1,6 +1,8 @@
 # Pinepined's Websites
 These are *(if you couldn't tell)* **ALL** the websites i made.
+
 Using HTML and a corporate CSS styling, all is well.
+
 All the different html files represent my progress (some out of date though)!
 ## Notes:
 - `Blog.html`'s styling is BROKEN on phones. The background colors and text spill out of the borders on small screens.
