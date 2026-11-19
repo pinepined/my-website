@@ -13,7 +13,9 @@ All the different html files represent my progress (some out of date though)!
 ## Websites:
 If you are on GitHub Pages, these are the file links:
 > [Main Page](index.html "My Main Page!")
+
 > [HyperText Markup Language](HyperTextMarkupLanguage.html "My First Website made!")
+
 >[My Portfolio](Myportfolio.html "Check my Portfolio!")
 
 *(i'm too lazy to include all of them so uhhhh)*
