@@ -8,4 +8,4 @@ All the different html files represent my progress (some out of date though)!
 - `Blog.html`'s styling is BROKEN on phones. The background colors and text spill out of the borders on small screens.
 - ignore all the `Icon?` files, it's just used for custom folder images for my MacBook. (which will or has been removed by the time you read this)
 - Same with `.DS_Store` files, all for my MacBook (which will be or have been removed by the time you read this)
-- The `buncha crap` folder is just random stuff, don't even bother with it...
+- The `buncha crap` folder is just random stuff, don't even bother with it.
